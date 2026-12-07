@@ -2,7 +2,7 @@
   "name": "wigglystuff",
   "package": "wigglystuff",
   "version": "1.0.0",
-  "title": "مكتبة wigglystuff — مكتبة wigglystuff للغة APL للغة APL",
+  "title": "مكتبة wigglystuff للغة APL",
   "description": "مكتبة wigglystuff للغة APL. كلمات عربية للغة APL تلف حزمة wigglystuff.",
   "entry": "wigglystuff_funcs.py",
   "license": "PSF-2.0",
