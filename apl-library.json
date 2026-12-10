@@ -1,20 +1,20 @@
 {
-  "name": "wigglystuff",
-  "package": "wigglystuff",
-  "version": "1.0.0",
-  "title": "مكتبة wigglystuff للغة APL",
-  "description": "مكتبة wigglystuff للغة APL. كلمات عربية للغة APL تلف حزمة wigglystuff.",
-  "entry": "wigglystuff_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wigglystuff"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wigglystuff"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wigglystuff"
+ "name": "wigglystuff",
+ "package": "wigglystuff",
+ "version": "1.0.0",
+ "title": "مكتبة wigglystuff للغة APL",
+ "description": "مجموعة ودجات تفاعلية للدفاتر بأسماء عربية: الرسوم والتحكّم.",
+ "entry": "wigglystuff_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wigglystuff"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wigglystuff"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wigglystuff"
 }
